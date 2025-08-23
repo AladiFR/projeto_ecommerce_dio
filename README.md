@@ -21,7 +21,7 @@ Pedido:
 
 ## Primeira Versão da Modelagem ✅
 
-
+![Diagrama_Inicial_E-commerce](./imgs/ecommerce_inicial.png)
 
 ## 📌 Desafio 📌
 
@@ -32,7 +32,7 @@ Refinar os seguintes pontos:
 
 ## Segunda Versão da Modelagem ✅
 
-
+![Diagrama_Refinado_E-commerce](./imgs/ecommerce_refinado.png)
 
 ### Ferramenta utilizada:
 
